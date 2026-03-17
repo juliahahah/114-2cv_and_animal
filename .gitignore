@@ -1,0 +1,10 @@
+diffusion-motion-inbetweening/
+HumanML3D/
+
+# Python/cache
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+Thumbs.db

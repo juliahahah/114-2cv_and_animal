@@ -1,0 +1,1827 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Library\\mingw-w64\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\usr\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Users\\julia\\anaconda3\\bin"
+        - "C:\\Users\\julia\\anaconda3\\condabin"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\julia\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\julia\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+      撌脩???撱箇蔭??2026/3/16 銝? 10:56:50??
+      
+      蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\4.2.3-msvc3\\CompilerIdC\\CompilerIdC.vcxproj"??
+      PrepareForBuild:
+        甇?撱箇??桅? "Debug\\"??
+        蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+        甇?撱箇??桅? "Debug\\CompilerIdC.tlog\\"??
+      InitializeBuildStatus:
+        ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"Debug\\CompilerIdC.tlog\\unsuccessfulbuild"??
+        甇?霈???唾? "Debug\\CompilerIdC.tlog\\unsuccessfulbuild"??
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\4.2.3-msvc3\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        甇??芷瑼? "Debug\\CompilerIdC.tlog\\unsuccessfulbuild"??
+        甇?霈???唾? "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate"??
+      撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\4.2.3-msvc3\\CompilerIdC\\CompilerIdC.vcxproj" (?身?格?) 撱箇蔭摰???
+      
+      撱箇蔭????
+          0 ?郎??
+          0 ?隤?
+      
+      蝬??? 00:00:00.37
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/4.2.3-msvc3/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Users/julia/anaconda3/"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/"
+      - "C:/Users/julia/anaconda3/Library/bin/"
+      - "C:/Users/julia/anaconda3/Scripts/"
+      - "C:/Users/julia/anaconda3/bin/"
+      - "C:/Users/julia/anaconda3/condabin/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/julia/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Library\\mingw-w64\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\usr\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Users\\julia\\anaconda3\\bin"
+        - "C:\\Users\\julia\\anaconda3\\condabin"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\julia\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\julia\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Users/julia/anaconda3/"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/"
+      - "C:/Users/julia/anaconda3/Library/bin/"
+      - "C:/Users/julia/anaconda3/Scripts/"
+      - "C:/Users/julia/anaconda3/bin/"
+      - "C:/Users/julia/anaconda3/condabin/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/julia/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link"
+      - "C:/Users/julia/anaconda3/lld-link.com"
+      - "C:/Users/julia/anaconda3/lld-link.exe"
+      - "C:/Users/julia/anaconda3/lld-link"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/lld-link.com"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/lld-link.exe"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/lld-link"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/lld-link.com"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/lld-link.exe"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/lld-link"
+      - "C:/Users/julia/anaconda3/Library/bin/lld-link.com"
+      - "C:/Users/julia/anaconda3/Library/bin/lld-link.exe"
+      - "C:/Users/julia/anaconda3/Library/bin/lld-link"
+      - "C:/Users/julia/anaconda3/Scripts/lld-link.com"
+      - "C:/Users/julia/anaconda3/Scripts/lld-link.exe"
+      - "C:/Users/julia/anaconda3/Scripts/lld-link"
+      - "C:/Users/julia/anaconda3/bin/lld-link.com"
+      - "C:/Users/julia/anaconda3/bin/lld-link.exe"
+      - "C:/Users/julia/anaconda3/bin/lld-link"
+      - "C:/Users/julia/anaconda3/condabin/lld-link.com"
+      - "C:/Users/julia/anaconda3/condabin/lld-link.exe"
+      - "C:/Users/julia/anaconda3/condabin/lld-link"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.com"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.exe"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/lld-link.com"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/lld-link.exe"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/lld-link"
+      - "C:/Users/julia/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/julia/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/julia/AppData/Roaming/npm/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Library\\mingw-w64\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\usr\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Users\\julia\\anaconda3\\bin"
+        - "C:\\Users\\julia\\anaconda3\\condabin"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\julia\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\julia\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Users/julia/anaconda3/"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/"
+      - "C:/Users/julia/anaconda3/Library/bin/"
+      - "C:/Users/julia/anaconda3/Scripts/"
+      - "C:/Users/julia/anaconda3/bin/"
+      - "C:/Users/julia/anaconda3/condabin/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/julia/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Library\\mingw-w64\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\usr\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Users\\julia\\anaconda3\\bin"
+        - "C:\\Users\\julia\\anaconda3\\condabin"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\julia\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\julia\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Users/julia/anaconda3/"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/"
+      - "C:/Users/julia/anaconda3/Library/bin/"
+      - "C:/Users/julia/anaconda3/Scripts/"
+      - "C:/Users/julia/anaconda3/bin/"
+      - "C:/Users/julia/anaconda3/condabin/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/julia/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt"
+      - "C:/Users/julia/anaconda3/mt.com"
+      - "C:/Users/julia/anaconda3/mt.exe"
+      - "C:/Users/julia/anaconda3/mt"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/mt.com"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/mt.exe"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/mt"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/mt.com"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/mt.exe"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/mt"
+      - "C:/Users/julia/anaconda3/Library/bin/mt.com"
+      - "C:/Users/julia/anaconda3/Library/bin/mt.exe"
+      - "C:/Users/julia/anaconda3/Library/bin/mt"
+      - "C:/Users/julia/anaconda3/Scripts/mt.com"
+      - "C:/Users/julia/anaconda3/Scripts/mt.exe"
+      - "C:/Users/julia/anaconda3/Scripts/mt"
+      - "C:/Users/julia/anaconda3/bin/mt.com"
+      - "C:/Users/julia/anaconda3/bin/mt.exe"
+      - "C:/Users/julia/anaconda3/bin/mt"
+      - "C:/Users/julia/anaconda3/condabin/mt.com"
+      - "C:/Users/julia/anaconda3/condabin/mt.exe"
+      - "C:/Users/julia/anaconda3/condabin/mt"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt.com"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt.exe"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt.com"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt.exe"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Program Files/nodejs/mt.com"
+      - "C:/Program Files/nodejs/mt.exe"
+      - "C:/Program Files/nodejs/mt"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/mt.com"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/mt.exe"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/mt"
+      - "C:/Users/julia/AppData/Roaming/npm/mt.com"
+      - "C:/Users/julia/AppData/Roaming/npm/mt.exe"
+      - "C:/Users/julia/AppData/Roaming/npm/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Library\\mingw-w64\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\usr\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Users\\julia\\anaconda3\\bin"
+        - "C:\\Users\\julia\\anaconda3\\condabin"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\julia\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\julia\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Users/julia/anaconda3/"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/"
+      - "C:/Users/julia/anaconda3/Library/bin/"
+      - "C:/Users/julia/anaconda3/Scripts/"
+      - "C:/Users/julia/anaconda3/bin/"
+      - "C:/Users/julia/anaconda3/condabin/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/julia/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Library\\mingw-w64\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\usr\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Users\\julia\\anaconda3\\bin"
+        - "C:\\Users\\julia\\anaconda3\\condabin"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\julia\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\julia\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Library\\mingw-w64\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\usr\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Users\\julia\\anaconda3\\bin"
+        - "C:\\Users\\julia\\anaconda3\\condabin"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\julia\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\julia\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+      撌脩???撱箇蔭??2026/3/16 銝? 10:56:51??
+      
+      蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\4.2.3-msvc3\\CompilerIdCXX\\CompilerIdCXX.vcxproj"??
+      PrepareForBuild:
+        甇?撱箇??桅? "Debug\\"??
+        蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+        甇?撱箇??桅? "Debug\\CompilerIdCXX.tlog\\"??
+      InitializeBuildStatus:
+        ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild"??
+        甇?霈???唾? "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild"??
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\4.2.3-msvc3\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        甇??芷瑼? "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild"??
+        甇?霈???唾? "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate"??
+      撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\4.2.3-msvc3\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (?身?格?) 撱箇蔭摰???
+      
+      撱箇蔭????
+          0 ?郎??
+          0 ?隤?
+      
+      蝬??? 00:00:00.42
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/4.2.3-msvc3/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Users/julia/anaconda3/"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/"
+      - "C:/Users/julia/anaconda3/Library/bin/"
+      - "C:/Users/julia/anaconda3/Scripts/"
+      - "C:/Users/julia/anaconda3/bin/"
+      - "C:/Users/julia/anaconda3/condabin/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/julia/AppData/Roaming/npm/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link"
+      - "C:/Users/julia/anaconda3/lld-link.com"
+      - "C:/Users/julia/anaconda3/lld-link.exe"
+      - "C:/Users/julia/anaconda3/lld-link"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/lld-link.com"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/lld-link.exe"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/lld-link"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/lld-link.com"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/lld-link.exe"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/lld-link"
+      - "C:/Users/julia/anaconda3/Library/bin/lld-link.com"
+      - "C:/Users/julia/anaconda3/Library/bin/lld-link.exe"
+      - "C:/Users/julia/anaconda3/Library/bin/lld-link"
+      - "C:/Users/julia/anaconda3/Scripts/lld-link.com"
+      - "C:/Users/julia/anaconda3/Scripts/lld-link.exe"
+      - "C:/Users/julia/anaconda3/Scripts/lld-link"
+      - "C:/Users/julia/anaconda3/bin/lld-link.com"
+      - "C:/Users/julia/anaconda3/bin/lld-link.exe"
+      - "C:/Users/julia/anaconda3/bin/lld-link"
+      - "C:/Users/julia/anaconda3/condabin/lld-link.com"
+      - "C:/Users/julia/anaconda3/condabin/lld-link.exe"
+      - "C:/Users/julia/anaconda3/condabin/lld-link"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.com"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.exe"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/lld-link.com"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/lld-link.exe"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/lld-link"
+      - "C:/Users/julia/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/julia/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/julia/AppData/Roaming/npm/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Library\\mingw-w64\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\usr\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Users\\julia\\anaconda3\\bin"
+        - "C:\\Users\\julia\\anaconda3\\condabin"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\julia\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\julia\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:584 (enable_language)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:557 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Users/julia/anaconda3/"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/"
+      - "C:/Users/julia/anaconda3/Library/bin/"
+      - "C:/Users/julia/anaconda3/Scripts/"
+      - "C:/Users/julia/anaconda3/bin/"
+      - "C:/Users/julia/anaconda3/condabin/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/"
+      - "C:/Users/julia/AppData/Roaming/npm/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/"
+      - "C:/Program Files/main/bin/"
+      - "C:/Program Files/main/sbin/"
+      - "C:/Program Files/main/"
+    searched_directories:
+      - "C:/Users/julia/anaconda3/rc.com"
+      - "C:/Users/julia/anaconda3/rc.exe"
+      - "C:/Users/julia/anaconda3/rc"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/rc.com"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/rc.exe"
+      - "C:/Users/julia/anaconda3/Library/mingw-w64/bin/rc"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/rc.com"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/rc.exe"
+      - "C:/Users/julia/anaconda3/Library/usr/bin/rc"
+      - "C:/Users/julia/anaconda3/Library/bin/rc.com"
+      - "C:/Users/julia/anaconda3/Library/bin/rc.exe"
+      - "C:/Users/julia/anaconda3/Library/bin/rc"
+      - "C:/Users/julia/anaconda3/Scripts/rc.com"
+      - "C:/Users/julia/anaconda3/Scripts/rc.exe"
+      - "C:/Users/julia/anaconda3/Scripts/rc"
+      - "C:/Users/julia/anaconda3/bin/rc.com"
+      - "C:/Users/julia/anaconda3/bin/rc.exe"
+      - "C:/Users/julia/anaconda3/bin/rc"
+      - "C:/Users/julia/anaconda3/condabin/rc.com"
+      - "C:/Users/julia/anaconda3/condabin/rc.exe"
+      - "C:/Users/julia/anaconda3/condabin/rc"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc.com"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc.exe"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc.com"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc.exe"
+      - "C:/Users/julia/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Program Files/nodejs/rc.com"
+      - "C:/Program Files/nodejs/rc.exe"
+      - "C:/Program Files/nodejs/rc"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/julia/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/julia/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/rc.com"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/rc.exe"
+      - "C:/Users/julia/AppData/Local/Programs/Git/cmd/rc"
+      - "C:/Users/julia/AppData/Roaming/npm/rc.com"
+      - "C:/Users/julia/AppData/Roaming/npm/rc.exe"
+      - "C:/Users/julia/AppData/Roaming/npm/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/rc.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/rc.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/rc"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/rc.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/rc.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/sbin/rc"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/rc.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/rc.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/rc"
+      - "C:/Program Files/main/bin/rc.com"
+      - "C:/Program Files/main/bin/rc.exe"
+      - "C:/Program Files/main/bin/rc"
+      - "C:/Program Files/main/sbin/rc.com"
+      - "C:/Program Files/main/sbin/rc.exe"
+      - "C:/Program Files/main/sbin/rc"
+      - "C:/Program Files/main/rc.com"
+      - "C:/Program Files/main/rc.exe"
+      - "C:/Program Files/main/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Library\\mingw-w64\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\usr\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Users\\julia\\anaconda3\\bin"
+        - "C:\\Users\\julia\\anaconda3\\condabin"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\julia\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\julia\\anaconda3\\Library\\bin"
+        - "C:\\Users\\julia\\anaconda3"
+        - "C:\\Users\\julia\\anaconda3\\Scripts"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\julia\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\julia\\AppData\\Local\\Programs\\Git\\cmd"
+        - "C:\\Users\\julia\\AppData\\Roaming\\npm"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files/main"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake"
+        - "C:/Program Files/main"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-h0z9vr"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-h0z9vr"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-h0z9vr'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_14795.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:51??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-h0z9vr\\cmTC_14795.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-h0z9vr\\Debug\\"??
+          甇?撱箇??桅? "cmTC_14795.dir\\Debug\\cmTC_14795.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_14795.dir\\Debug\\cmTC_14795.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_14795.dir\\Debug\\cmTC_14795.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_14795.dir\\Debug\\\\" /Fd"cmTC_14795.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_14795.dir\\Debug\\\\" /Fd"cmTC_14795.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-h0z9vr\\Debug\\cmTC_14795.exe" /INCREMENTAL /ILK:"cmTC_14795.dir\\Debug\\cmTC_14795.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-h0z9vr/Debug/cmTC_14795.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-h0z9vr/Debug/cmTC_14795.lib" /MACHINE:X64  /machine:x64 cmTC_14795.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_14795.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-h0z9vr\\Debug\\cmTC_14795.exe
+        FinalizeBuildStatus:
+          甇??芷瑼? "cmTC_14795.dir\\Debug\\cmTC_14795.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_14795.dir\\Debug\\cmTC_14795.tlog\\cmTC_14795.lastbuildstate"??
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-h0z9vr\\cmTC_14795.vcxproj" (?身?格?) 撱箇蔭摰???
+        
+        撱箇蔭????
+            0 ?郎??
+            0 ?隤?
+        
+        蝬??? 00:00:00.36
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.50.35726.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-bxxnfm"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-bxxnfm"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-bxxnfm'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d0d36.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:52??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bxxnfm\\cmTC_d0d36.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bxxnfm\\Debug\\"??
+          甇?撱箇??桅? "cmTC_d0d36.dir\\Debug\\cmTC_d0d36.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_d0d36.dir\\Debug\\cmTC_d0d36.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_d0d36.dir\\Debug\\cmTC_d0d36.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_d0d36.dir\\Debug\\\\" /Fd"cmTC_d0d36.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_d0d36.dir\\Debug\\\\" /Fd"cmTC_d0d36.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bxxnfm\\Debug\\cmTC_d0d36.exe" /INCREMENTAL /ILK:"cmTC_d0d36.dir\\Debug\\cmTC_d0d36.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-bxxnfm/Debug/cmTC_d0d36.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-bxxnfm/Debug/cmTC_d0d36.lib" /MACHINE:X64  /machine:x64 cmTC_d0d36.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_d0d36.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bxxnfm\\Debug\\cmTC_d0d36.exe
+        FinalizeBuildStatus:
+          甇??芷瑼? "cmTC_d0d36.dir\\Debug\\cmTC_d0d36.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_d0d36.dir\\Debug\\cmTC_d0d36.tlog\\cmTC_d0d36.lastbuildstate"??
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bxxnfm\\cmTC_d0d36.vcxproj" (?身?格?) 撱箇蔭摰???
+        
+        撱箇蔭????
+            0 ?郎??
+            0 ?隤?
+        
+        蝬??? 00:00:00.42
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.50.35726.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindOpenMP.cmake:333 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindOpenMP.cmake:640 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:10 (find_package)"
+    description: "Detecting C OpenMP compiler info"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-uvzxxi"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-uvzxxi"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_C_openmp"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-uvzxxi'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e5aff.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:53??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uvzxxi\\cmTC_e5aff.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uvzxxi\\Debug\\"??
+          甇?撱箇??桅? "cmTC_e5aff.dir\\Debug\\cmTC_e5aff.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_e5aff.dir\\Debug\\cmTC_e5aff.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_e5aff.dir\\Debug\\cmTC_e5aff.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /openmp /Fo"cmTC_e5aff.dir\\Debug\\\\" /Fd"cmTC_e5aff.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uvzxxi\\OpenMPTryFlag.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /openmp /Fo"cmTC_e5aff.dir\\Debug\\\\" /Fd"cmTC_e5aff.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uvzxxi\\OpenMPTryFlag.c"
+          OpenMPTryFlag.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uvzxxi\\Debug\\cmTC_e5aff.exe" /INCREMENTAL /ILK:"cmTC_e5aff.dir\\Debug\\cmTC_e5aff.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-uvzxxi/Debug/cmTC_e5aff.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-uvzxxi/Debug/cmTC_e5aff.lib" /MACHINE:X64  /machine:x64 cmTC_e5aff.dir\\Debug\\OpenMPTryFlag.obj
+          cmTC_e5aff.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uvzxxi\\Debug\\cmTC_e5aff.exe
+        FinalizeBuildStatus:
+          甇??芷瑼? "cmTC_e5aff.dir\\Debug\\cmTC_e5aff.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_e5aff.dir\\Debug\\cmTC_e5aff.tlog\\cmTC_e5aff.lastbuildstate"??
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-uvzxxi\\cmTC_e5aff.vcxproj" (?身?格?) 撱箇蔭摰???
+        
+        撱箇蔭????
+            0 ?郎??
+            0 ?隤?
+        
+        蝬??? 00:00:00.35
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindOpenMP.cmake:333 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindOpenMP.cmake:640 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:10 (find_package)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-bd0xof"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-bd0xof"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_openmp"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-bd0xof'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_9119c.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:53??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bd0xof\\cmTC_9119c.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bd0xof\\Debug\\"??
+          甇?撱箇??桅? "cmTC_9119c.dir\\Debug\\cmTC_9119c.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_9119c.dir\\Debug\\cmTC_9119c.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_9119c.dir\\Debug\\cmTC_9119c.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /openmp /Fo"cmTC_9119c.dir\\Debug\\\\" /Fd"cmTC_9119c.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bd0xof\\OpenMPTryFlag.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /openmp /Fo"cmTC_9119c.dir\\Debug\\\\" /Fd"cmTC_9119c.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bd0xof\\OpenMPTryFlag.cpp"
+          OpenMPTryFlag.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bd0xof\\Debug\\cmTC_9119c.exe" /INCREMENTAL /ILK:"cmTC_9119c.dir\\Debug\\cmTC_9119c.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-bd0xof/Debug/cmTC_9119c.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-bd0xof/Debug/cmTC_9119c.lib" /MACHINE:X64  /machine:x64 cmTC_9119c.dir\\Debug\\OpenMPTryFlag.obj
+          cmTC_9119c.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bd0xof\\Debug\\cmTC_9119c.exe
+        FinalizeBuildStatus:
+          甇??芷瑼? "cmTC_9119c.dir\\Debug\\cmTC_9119c.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_9119c.dir\\Debug\\cmTC_9119c.tlog\\cmTC_9119c.lastbuildstate"??
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bd0xof\\cmTC_9119c.vcxproj" (?身?格?) 撱箇蔭摰???
+        
+        撱箇蔭????
+            0 ?郎??
+            0 ?隤?
+        
+        蝬??? 00:00:00.37
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindOpenMP.cmake:574 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindOpenMP.cmake:714 (_OPENMP_GET_SPEC_DATE)"
+      - "CMakeLists.txt:10 (find_package)"
+    description: "Detecting C OpenMP version"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-n028ew"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-n028ew"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "OpenMP_SPECTEST_C_"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-n028ew'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e12ae.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:54??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n028ew\\cmTC_e12ae.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n028ew\\Debug\\"??
+          甇?撱箇??桅? "cmTC_e12ae.dir\\Debug\\cmTC_e12ae.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_e12ae.dir\\Debug\\cmTC_e12ae.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_e12ae.dir\\Debug\\cmTC_e12ae.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /openmp /Fo"cmTC_e12ae.dir\\Debug\\\\" /Fd"cmTC_e12ae.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n028ew\\OpenMPCheckVersion.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /openmp /Fo"cmTC_e12ae.dir\\Debug\\\\" /Fd"cmTC_e12ae.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n028ew\\OpenMPCheckVersion.c"
+          OpenMPCheckVersion.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n028ew\\Debug\\cmTC_e12ae.exe" /INCREMENTAL /ILK:"cmTC_e12ae.dir\\Debug\\cmTC_e12ae.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-n028ew/Debug/cmTC_e12ae.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-n028ew/Debug/cmTC_e12ae.lib" /MACHINE:X64  /machine:x64 cmTC_e12ae.dir\\Debug\\OpenMPCheckVersion.obj
+          cmTC_e12ae.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n028ew\\Debug\\cmTC_e12ae.exe
+        FinalizeBuildStatus:
+          甇??芷瑼? "cmTC_e12ae.dir\\Debug\\cmTC_e12ae.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_e12ae.dir\\Debug\\cmTC_e12ae.tlog\\cmTC_e12ae.lastbuildstate"??
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-n028ew\\cmTC_e12ae.vcxproj" (?身?格?) 撱箇蔭摰???
+        
+        撱箇蔭????
+            0 ?郎??
+            0 ?隤?
+        
+        蝬??? 00:00:00.41
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindOpenMP.cmake:574 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindOpenMP.cmake:714 (_OPENMP_GET_SPEC_DATE)"
+      - "CMakeLists.txt:10 (find_package)"
+    description: "Detecting CXX OpenMP version"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-ratcj5"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-ratcj5"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "OpenMP_SPECTEST_CXX_"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-ratcj5'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_eb804.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:55??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ratcj5\\cmTC_eb804.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ratcj5\\Debug\\"??
+          甇?撱箇??桅? "cmTC_eb804.dir\\Debug\\cmTC_eb804.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_eb804.dir\\Debug\\cmTC_eb804.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_eb804.dir\\Debug\\cmTC_eb804.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /openmp /Fo"cmTC_eb804.dir\\Debug\\\\" /Fd"cmTC_eb804.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ratcj5\\OpenMPCheckVersion.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /openmp /Fo"cmTC_eb804.dir\\Debug\\\\" /Fd"cmTC_eb804.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ratcj5\\OpenMPCheckVersion.cpp"
+          OpenMPCheckVersion.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ratcj5\\Debug\\cmTC_eb804.exe" /INCREMENTAL /ILK:"cmTC_eb804.dir\\Debug\\cmTC_eb804.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-ratcj5/Debug/cmTC_eb804.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-ratcj5/Debug/cmTC_eb804.lib" /MACHINE:X64  /machine:x64 cmTC_eb804.dir\\Debug\\OpenMPCheckVersion.obj
+          cmTC_eb804.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ratcj5\\Debug\\cmTC_eb804.exe
+        FinalizeBuildStatus:
+          甇??芷瑼? "cmTC_eb804.dir\\Debug\\cmTC_eb804.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_eb804.dir\\Debug\\cmTC_eb804.tlog\\cmTC_eb804.lastbuildstate"??
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ratcj5\\cmTC_eb804.vcxproj" (?身?格?) 撱箇蔭摰???
+        
+        撱箇蔭????
+            0 ?郎??
+            0 ?隤?
+        
+        蝬??? 00:00:00.40
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "vendor/glfw/CMakeLists.txt:61 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-25hm9x"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-25hm9x"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/vendor/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-25hm9x'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_7b17c.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:55??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-25hm9x\\cmTC_7b17c.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-25hm9x\\Debug\\"??
+          甇?撱箇??桅? "cmTC_7b17c.dir\\Debug\\cmTC_7b17c.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_7b17c.dir\\Debug\\cmTC_7b17c.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_7b17c.dir\\Debug\\cmTC_7b17c.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_7b17c.dir\\Debug\\\\" /Fd"cmTC_7b17c.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-25hm9x\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_7b17c.dir\\Debug\\\\" /Fd"cmTC_7b17c.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-25hm9x\\src.c"
+          src.c
+        C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-25hm9x\\src.c(1,10): error C1083: ?⊥????瑼?: 'pthread.h': No such file or directory [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-25hm9x\\cmTC_7b17c.vcxproj]
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-25hm9x\\cmTC_7b17c.vcxproj" (?身?格?) 撱箇蔭摰? -- 憭望???
+        
+        撱箇蔭憭望???
+        
+        "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-25hm9x\\cmTC_7b17c.vcxproj" (?身?格?) (1) ->
+        (ClCompile ?格?) -> 
+          C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-25hm9x\\src.c(1,10): error C1083: ?⊥????瑼?: 'pthread.h': No such file or directory [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-25hm9x\\cmTC_7b17c.vcxproj]
+        
+            0 ?郎??
+            1 ?隤?
+        
+        蝬??? 00:00:00.25
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "vendor/glfw/CMakeLists.txt:61 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-g4yaty"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-g4yaty"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/vendor/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-g4yaty'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_6eab2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:56??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g4yaty\\cmTC_6eab2.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g4yaty\\Debug\\"??
+          甇?撱箇??桅? "cmTC_6eab2.dir\\Debug\\cmTC_6eab2.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_6eab2.dir\\Debug\\cmTC_6eab2.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_6eab2.dir\\Debug\\cmTC_6eab2.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_6eab2.dir\\Debug\\\\" /Fd"cmTC_6eab2.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g4yaty\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_6eab2.dir\\Debug\\\\" /Fd"cmTC_6eab2.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g4yaty\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g4yaty\\Debug\\cmTC_6eab2.exe" /INCREMENTAL /ILK:"cmTC_6eab2.dir\\Debug\\cmTC_6eab2.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-g4yaty/Debug/cmTC_6eab2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-g4yaty/Debug/cmTC_6eab2.lib" /MACHINE:X64  /machine:x64 cmTC_6eab2.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ?⊥???瑼? 'pthreads.lib' [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g4yaty\\cmTC_6eab2.vcxproj]
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g4yaty\\cmTC_6eab2.vcxproj" (?身?格?) 撱箇蔭摰? -- 憭望???
+        
+        撱箇蔭憭望???
+        
+        "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g4yaty\\cmTC_6eab2.vcxproj" (?身?格?) (1) ->
+        (Link ?格?) -> 
+          LINK : fatal error LNK1104: ?⊥???瑼? 'pthreads.lib' [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g4yaty\\cmTC_6eab2.vcxproj]
+        
+            0 ?郎??
+            1 ?隤?
+        
+        蝬??? 00:00:00.31
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "vendor/glfw/CMakeLists.txt:61 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-sic88x"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-sic88x"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/vendor/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-sic88x'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_26f83.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:56??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sic88x\\cmTC_26f83.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sic88x\\Debug\\"??
+          甇?撱箇??桅? "cmTC_26f83.dir\\Debug\\cmTC_26f83.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_26f83.dir\\Debug\\cmTC_26f83.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_26f83.dir\\Debug\\cmTC_26f83.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_26f83.dir\\Debug\\\\" /Fd"cmTC_26f83.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sic88x\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_26f83.dir\\Debug\\\\" /Fd"cmTC_26f83.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sic88x\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sic88x\\Debug\\cmTC_26f83.exe" /INCREMENTAL /ILK:"cmTC_26f83.dir\\Debug\\cmTC_26f83.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-sic88x/Debug/cmTC_26f83.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-sic88x/Debug/cmTC_26f83.lib" /MACHINE:X64  /machine:x64 cmTC_26f83.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ?⊥???瑼? 'pthread.lib' [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sic88x\\cmTC_26f83.vcxproj]
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sic88x\\cmTC_26f83.vcxproj" (?身?格?) 撱箇蔭摰? -- 憭望???
+        
+        撱箇蔭憭望???
+        
+        "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sic88x\\cmTC_26f83.vcxproj" (?身?格?) (1) ->
+        (Link ?格?) -> 
+          LINK : fatal error LNK1104: ?⊥???瑼? 'pthread.lib' [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-sic88x\\cmTC_26f83.vcxproj]
+        
+            0 ?郎??
+            1 ?隤?
+        
+        蝬??? 00:00:00.29
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:60 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test COMPILER_SUPPORT_MARCH_NATIVE"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-28wf72"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-28wf72"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "COMPILER_SUPPORT_MARCH_NATIVE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-28wf72'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_0baab.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:57??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-28wf72\\cmTC_0baab.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-28wf72\\Debug\\"??
+          甇?撱箇??桅? "cmTC_0baab.dir\\Debug\\cmTC_0baab.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_0baab.dir\\Debug\\cmTC_0baab.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_0baab.dir\\Debug\\cmTC_0baab.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D COMPILER_SUPPORT_MARCH_NATIVE /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_0baab.dir\\Debug\\\\" /Fd"cmTC_0baab.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue  -march=native "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-28wf72\\src.cxx"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D COMPILER_SUPPORT_MARCH_NATIVE /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_0baab.dir\\Debug\\\\" /Fd"cmTC_0baab.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue  -march=native "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-28wf72\\src.cxx"
+        cl : ?賭誘?? warning D9002: 敹賜?芰???'-march=native' [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-28wf72\\cmTC_0baab.vcxproj]
+          src.cxx
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-28wf72\\Debug\\cmTC_0baab.exe" /INCREMENTAL /ILK:"cmTC_0baab.dir\\Debug\\cmTC_0baab.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-28wf72/Debug/cmTC_0baab.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-28wf72/Debug/cmTC_0baab.lib" /MACHINE:X64  /machine:x64 cmTC_0baab.dir\\Debug\\src.obj
+          cmTC_0baab.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-28wf72\\Debug\\cmTC_0baab.exe
+        FinalizeBuildStatus:
+          甇??芷瑼? "cmTC_0baab.dir\\Debug\\cmTC_0baab.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_0baab.dir\\Debug\\cmTC_0baab.tlog\\cmTC_0baab.lastbuildstate"??
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-28wf72\\cmTC_0baab.vcxproj" (?身?格?) 撱箇蔭摰???
+        
+        撱箇蔭????
+        
+        "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-28wf72\\cmTC_0baab.vcxproj" (?身?格?) (1) ->
+        (ClCompile ?格?) -> 
+          cl : ?賭誘?? warning D9002: 敹賜?芰???'-march=native' [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-28wf72\\cmTC_0baab.vcxproj]
+        
+            1 ?郎??
+            0 ?隤?
+        
+        蝬??? 00:00:00.38
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:61 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test COMPILER_SUPPORT_xHOST"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-rhhum9"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-rhhum9"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "COMPILER_SUPPORT_xHOST"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-rhhum9'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_cafef.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:57??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhhum9\\cmTC_cafef.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhhum9\\Debug\\"??
+          甇?撱箇??桅? "cmTC_cafef.dir\\Debug\\cmTC_cafef.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_cafef.dir\\Debug\\cmTC_cafef.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_cafef.dir\\Debug\\cmTC_cafef.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D COMPILER_SUPPORT_xHOST /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_cafef.dir\\Debug\\\\" /Fd"cmTC_cafef.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue  -xHost "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhhum9\\src.cxx"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D COMPILER_SUPPORT_xHOST /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_cafef.dir\\Debug\\\\" /Fd"cmTC_cafef.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue  -xHost "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhhum9\\src.cxx"
+        cl : ?賭誘?? warning D9002: 敹賜?芰???'-xHost' [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhhum9\\cmTC_cafef.vcxproj]
+          src.cxx
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhhum9\\Debug\\cmTC_cafef.exe" /INCREMENTAL /ILK:"cmTC_cafef.dir\\Debug\\cmTC_cafef.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-rhhum9/Debug/cmTC_cafef.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-rhhum9/Debug/cmTC_cafef.lib" /MACHINE:X64  /machine:x64 cmTC_cafef.dir\\Debug\\src.obj
+          cmTC_cafef.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhhum9\\Debug\\cmTC_cafef.exe
+        FinalizeBuildStatus:
+          甇??芷瑼? "cmTC_cafef.dir\\Debug\\cmTC_cafef.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_cafef.dir\\Debug\\cmTC_cafef.tlog\\cmTC_cafef.lastbuildstate"??
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhhum9\\cmTC_cafef.vcxproj" (?身?格?) 撱箇蔭摰???
+        
+        撱箇蔭????
+        
+        "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhhum9\\cmTC_cafef.vcxproj" (?身?格?) (1) ->
+        (ClCompile ?格?) -> 
+          cl : ?賭誘?? warning D9002: 敹賜?芰???'-xHost' [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rhhum9\\cmTC_cafef.vcxproj]
+        
+            1 ?郎??
+            0 ?隤?
+        
+        蝬??? 00:00:00.37
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-4.2/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:62 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test COMPILER_SUPPORT_QxHOST"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-r3sb2x"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-r3sb2x"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "COMPILER_SUPPORT_QxHOST"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-r3sb2x'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_0ca5b.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:58??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r3sb2x\\cmTC_0ca5b.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r3sb2x\\Debug\\"??
+          甇?撱箇??桅? "cmTC_0ca5b.dir\\Debug\\cmTC_0ca5b.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_0ca5b.dir\\Debug\\cmTC_0ca5b.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_0ca5b.dir\\Debug\\cmTC_0ca5b.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D COMPILER_SUPPORT_QxHOST /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_0ca5b.dir\\Debug\\\\" /Fd"cmTC_0ca5b.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue  /QxHost "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r3sb2x\\src.cxx"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D COMPILER_SUPPORT_QxHOST /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_0ca5b.dir\\Debug\\\\" /Fd"cmTC_0ca5b.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue  /QxHost "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r3sb2x\\src.cxx"
+        cl : ?賭誘?? warning D9002: 敹賜?芰???'/QxHost' [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r3sb2x\\cmTC_0ca5b.vcxproj]
+          src.cxx
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r3sb2x\\Debug\\cmTC_0ca5b.exe" /INCREMENTAL /ILK:"cmTC_0ca5b.dir\\Debug\\cmTC_0ca5b.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-r3sb2x/Debug/cmTC_0ca5b.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/build/CMakeFiles/CMakeScratch/TryCompile-r3sb2x/Debug/cmTC_0ca5b.lib" /MACHINE:X64  /machine:x64 cmTC_0ca5b.dir\\Debug\\src.obj
+          cmTC_0ca5b.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r3sb2x\\Debug\\cmTC_0ca5b.exe
+        FinalizeBuildStatus:
+          甇??芷瑼? "cmTC_0ca5b.dir\\Debug\\cmTC_0ca5b.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_0ca5b.dir\\Debug\\cmTC_0ca5b.tlog\\cmTC_0ca5b.lastbuildstate"??
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r3sb2x\\cmTC_0ca5b.vcxproj" (?身?格?) 撱箇蔭摰???
+        
+        撱箇蔭????
+        
+        "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r3sb2x\\cmTC_0ca5b.vcxproj" (?身?格?) (1) ->
+        (ClCompile ?格?) -> 
+          cl : ?賭誘?? warning D9002: 敹賜?芰???'/QxHost' [C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\build\\CMakeFiles\\CMakeScratch\\TryCompile-r3sb2x\\cmTC_0ca5b.vcxproj]
+        
+            1 ?郎??
+            0 ?隤?
+        
+        蝬??? 00:00:00.39
+        
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "CMakeLists.txt:74 (try_run)"
+    directories:
+      source: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/bin/CMakeFiles/CMakeTmp"
+      binary: "C:/Users/julia/Desktop/\u96fb\u8166\u52d5\u756b/hw1/hw1_student_id/bin/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "AVX2_COMPILE_RESULT"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/julia/Desktop/電腦動畫/hw1/hw1_student_id/bin/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_851ad.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework ??MSBuild ? 18.4.0+6e61e96ac
+        撌脩???撱箇蔭??2026/3/16 銝? 10:56:59??
+        
+        蝭\xc2\x80暺?1 (?身?格?) 銝?撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\bin\\CMakeFiles\\CMakeTmp\\cmTC_851ad.vcxproj"??
+        PrepareForBuild:
+          蝯??撓?箏歇??楊霅臬閮箸?撘?撠??隤日?撅扎\xc2\x80??\xc2\x80閰喟敦鞈?嚗?? https://aka.ms/cpp/structured-output??
+          甇?撱箇??桅? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\bin\\CMakeFiles\\CMakeTmp\\Debug\\"??
+          甇?撱箇??桅? "cmTC_851ad.dir\\Debug\\cmTC_851ad.tlog\\"??
+        InitializeBuildStatus:
+          ?望??鈭?"AlwaysCreate"嚗?甇斗迤?典遣蝡?"cmTC_851ad.dir\\Debug\\cmTC_851ad.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_851ad.dir\\Debug\\cmTC_851ad.tlog\\unsuccessfulbuild"??
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_851ad.dir\\Debug\\\\" /Fd"cmTC_851ad.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\vendor\\test\\cpu_avx2.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.50.35726 for x64
+          Copyright (C) Microsoft Corporation.  ??甈???銝虫??????押\xc2\x80?
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_851ad.dir\\Debug\\\\" /Fd"cmTC_851ad.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\vendor\\test\\cpu_avx2.cpp"
+          cpu_avx2.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\bin\\CMakeFiles\\CMakeTmp\\Debug\\cmTC_851ad.exe" /INCREMENTAL /ILK:"cmTC_851ad.dir\\Debug\\cmTC_851ad.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/bin/CMakeFiles/CMakeTmp/Debug/cmTC_851ad.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/julia/Desktop/?餉?/hw1/hw1_student_id/bin/CMakeFiles/CMakeTmp/Debug/cmTC_851ad.lib" /MACHINE:X64  /machine:x64 cmTC_851ad.dir\\Debug\\cpu_avx2.obj
+          cmTC_851ad.vcxproj -> C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\bin\\CMakeFiles\\CMakeTmp\\Debug\\cmTC_851ad.exe
+        FinalizeBuildStatus:
+          甇??芷瑼? "cmTC_851ad.dir\\Debug\\cmTC_851ad.tlog\\unsuccessfulbuild"??
+          甇?霈???唾? "cmTC_851ad.dir\\Debug\\cmTC_851ad.tlog\\cmTC_851ad.lastbuildstate"??
+        撠? "C:\\Users\\julia\\Desktop\\?餉?\\hw1\\hw1_student_id\\bin\\CMakeFiles\\CMakeTmp\\cmTC_851ad.vcxproj" (?身?格?) 撱箇蔭摰???
+        
+        撱箇蔭????
+            0 ?郎??
+            0 ?隤?
+        
+        蝬??? 00:00:00.41
+        
+      exitCode: 0
+    runResult:
+      variable: "AVX2_RUN_RESULT"
+      cached: true
+      stdout: |
+      stderr: |
+      exitCode: 0
