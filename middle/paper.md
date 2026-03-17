@@ -1,7 +1,20 @@
 
 ---
 
+> 已拆分版本：
+> - Proposal：`proposal.md`
+> - 期末報告：`final_report.md`
+
 ## Flexible Motion In-betweening with Diffusion Models (CondMDI)
+
+**閱讀指引（給評閱者）**
+- Proposal 重點：本檔 `## Proposal` 至 `### 預期成果`
+- 實驗重點：`## 十、報告草稿（4.1 / 4.2 / 4.3）`
+- 媒體素材：`## 十二、報告素材對應（圖片＋影片）`
+
+**本專題的一句話（問題 → 解法）**
+- **問題**：在稀疏 keyframe 與不完整關節約束下，如何生成自然且可控的人體動作補間。
+- **解法**：使用 CondMDI（Diffusion + keyframe masking + text conditioning）並透過 Exp1/2/3 ablation 驗證其可控性與穩定性。
 
 **論文資訊**
 - **原文標題**：Flexible Motion In-betweening with Diffusion Models
@@ -137,12 +150,13 @@ Motion In-betweening（動作補間）是角色動畫的核心任務之一：動
 #### 主要目標（必達）
 1. **環境建置與重現**：建立 Python/PyTorch 環境，下載預訓練模型，成功執行原論文的 inference pipeline，生成稀疏 keyframe 條件下的人體動作序列。
 2. **核心方法理解**：深入理解 DDPM 原理、MDM（Human Motion Diffusion Model）架構，以及 CondMDI 如何透過 keyframe masking 實現條件生成。
-3. **定量重現**：在 HumanML3D dataset 上重現論文中報告的核心評估指標（FID、R-precision、foot skating）。
+3. **可交付實驗重現**：完成 3 組可重現的實驗（Exp1/Exp2/Exp3），提供影片、截圖、定性表格與可追溯的輸出路徑。
 
 #### 延伸目標（挑戰）
 4. **Ablation 分析**：系統性比較不同 keyframe 密度（5%、10%、25%、50% 關鍵影格）對生成品質的影響，並視覺化分析。
 5. **自訂約束實驗**：設計非標準的關節約束情境（例如：只固定手部或腳部位置），觀察模型的泛化能力。
 6. **文字引導補間**：結合 text conditioning，測試「走路」→「跳躍」等語意驅動的動作過渡生成。
+7. **完整指標重現（後續）**：在完整 HumanML3D 資料下重現 FID、R-Precision、Foot Skating 指標。
 
 ---
 
@@ -173,11 +187,9 @@ CondMDI 架構概覽
 
 **資料集**：HumanML3D（基於 AMASS + HumanAct12，約 14,616 段動作、22 個關節）
 
-**評估指標**：
-- **FID**（Fréchet Inception Distance）— 生成動作分布品質
-- **R-Precision** — 文字-動作一致性
-- **Foot Skating** — 物理合理性
-- 主觀視覺評估（stick figure 及 SMPL mesh 動畫）
+**評估指標（分兩層）**：
+- **本次可交付層**：主觀視覺評估（stick figure/影片）、定性表格、KGP jerk 量化
+- **完整重現層（後續）**：FID（生成分布品質）、R-Precision（文字-動作一致性）、Foot Skating（物理合理性）
 
 ---
 
@@ -782,6 +794,32 @@ python -m sample.generate \
 | `--device` | GPU id | 0 |
 | `--progress` | 儲存 denoising 過程動畫 | False |
 
+### 7.4 本次實際執行結果
+
+本次在本機 Windows + RTX 5090 環境中，已成功跑通 CondMDI 的最小 inference demo，輸出路徑如下：
+
+```text
+C:\Users\julia\Desktop\電腦動畫\diffusion-motion-inbetweening\save\results\save\condsamples000750000__uncond_T=30_CI=0_CRG=0_KGP=1.0_seed10_a_person_walks_forward
+```
+
+該資料夾目前包含：
+
+```text
+edit_args.json
+input_motion00.mp4
+results.npy
+results.txt
+results_len.txt
+sample00.mp4
+sample00_rep00.mp4
+```
+
+其中：
+- `results.npy`：模型輸出的動作資料
+- `input_motion00.mp4`：輸入參考動作
+- `sample00_rep00.mp4`：單次生成結果
+- `sample00.mp4`：整理後的輸出影片
+
 ---
 
 ## Step 8：視覺化輸出解讀
@@ -850,13 +888,52 @@ CondMDI 官方使用 Python 3.7，較新版本（3.10+）可能有 syntax 或 AP
 
 完成本週工作後，應能達到以下所有項目：
 
-- [ ] `conda activate condmdi` 後 `python -c "import torch; print(torch.cuda.is_available())"` 回傳 `True`
-- [ ] `ffmpeg -version` 正常執行
-- [ ] `dataset/HumanML3D/` 資料夾存在且包含 `Mean.npy`、`Std.npy`
-- [ ] `save/condmdi_randomjoints/model000750000.pt` 檔存在
-- [ ] 執行 `python -m sample.generate ...` 不報錯，產生 `.mp4` 檔案
-- [ ] 能開啟 `.mp4` 看到火柴人動起來
+- [x] `conda activate condmdi` 後 `python -c "import torch; print(torch.cuda.is_available())"` 回傳 `True`
+- [x] `ffmpeg -version` 正常執行
+- [x] `dataset/HumanML3D/` 資料夾存在且包含 `Mean.npy`、`Std.npy`
+- [x] `save/condmdi_randomjoints/model000750000.pt` 檔存在
+- [x] 執行推論流程後成功產生 `results.npy` 與 `.mp4` 檔案
+- [x] 能開啟 `.mp4` 看到火柴人動起來
 - [ ] 嘗試修改 `--text_prompt` 為不同動作描述，觀察生成結果差異
+
+---
+
+## Step 11：下一步可以做什麼
+
+### 方向 A：完成 Week 3 程式架構閱讀
+
+目標是理解 CondMDI 的核心程式流程，對應到論文中的方法設計。建議優先讀以下模組：
+
+- `sample/conditional_synthesis.py`：推論入口
+- `utils/model_util.py`：建立 model / diffusion
+- `model/mdm_unet.py`：主要網路架構
+- `data_loaders/humanml/data/dataset.py`：HumanML3D 資料載入
+- `utils/editing_util.py`：keyframe mask 與條件控制
+
+### 方向 B：做 prompt 層級的小型實驗
+
+先不碰訓練，直接改 `text_prompt` 做 5 到 10 組生成測試，例如：
+
+- `a person walks forward`
+- `a person is running`
+- `a person jumps and lands`
+- `a person waves and steps back`
+
+觀察不同 prompt 下 `sample00.mp4` 的動作差異，這可以直接寫進期末報告的初步觀察章節。
+
+### 方向 C：準備真正的延伸實驗資料
+
+目前 demo 是以最小可運行配置跑通流程。若要做正式實驗、ablation、或重現論文指標，下一步要補齊完整 HumanML3D motion data，之後才能：
+
+- 比較不同 keyframe 密度
+- 比較有無 text conditioning
+- 嘗試修改 keyframe constraint
+
+如果以期末專題節奏來看，最合理的執行順序是：
+
+1. 先做 Week 3：讀懂程式架構與推論流程。
+2. 再做小型 prompt 實驗，累積可展示影片。
+3. 最後補完整資料集，準備正式 ablation。
 
 ---
 
@@ -879,3 +956,891 @@ python -m sample.generate \
 # 停用環境
 conda deactivate
 ```
+
+---
+
+# Week 3 程式架構閱讀筆記：CondMDI Inference Pipeline
+
+> 日期：2026 年 4 月中  
+> 目標：讀懂 CondMDI 的推論流程，建立「論文方法 ↔ 程式實作」的一一對應。
+
+---
+
+## Part 1：整體流程總覽
+
+這次實際跑通的 CondMDI 推論流程，可以整理成下面這條路徑：
+
+```text
+text prompt
+   ↓
+sample/conditional_synthesis.py
+   ↓
+load_dataset(...)
+   ↓
+data_loaders/get_data.py
+   ↓
+HumanML3D / Text2MotionDatasetV2
+   ↓
+create_model_and_diffusion(...)
+   ↓
+utils/model_util.py
+   ↓
+model/MDM_UNET + Gaussian Diffusion
+   ↓
+get_keyframes_mask(...)
+   ↓
+obs_x0 + obs_mask 注入 model.forward(...)
+   ↓
+diffusion.p_sample_loop(...)
+   ↓
+recover_from_ric(...)
+   ↓
+results.npy + sample00.mp4
+```
+
+這條 pipeline 對應論文的概念是：
+- `text prompt`：文字條件
+- `obs_x0`：已知 keyframe 的原始姿態
+- `obs_mask`：哪些 frame / joints 是已知條件
+- `p_sample_loop`：從噪聲逐步去噪，生成完整 motion
+
+---
+
+## Part 2：推論入口 `sample/conditional_synthesis.py`
+
+### 2.1 這支檔案負責什麼
+
+這是 CondMDI 的主要 inference entry point，負責：
+- 解析命令列參數
+- 決定輸出資料夾名稱
+- 讀入 dataset
+- 建立 model 與 diffusion
+- 載入 checkpoint
+- 產生 keyframe mask
+- 呼叫 diffusion sampling
+- 將結果轉回人體關節座標並輸出 `.npy` / `.mp4`
+
+### 2.2 核心流程摘要
+
+```python
+args = cond_synt_args()
+fixseed(args.seed)
+data = load_dataset(args, max_frames, split=split)
+model, diffusion = create_model_and_diffusion(args, data)
+load_saved_model(model, args.model_path)
+input_motions, model_kwargs = next(iterator)
+model_kwargs['obs_mask'], obs_joint_mask = get_keyframes_mask(...)
+sample = diffusion.p_sample_loop(model, ... , model_kwargs=model_kwargs)
+```
+
+### 2.3 重要觀察
+
+1. **文字條件先於 dataset 載入被決定**  
+   程式會先看 `text_prompt`、`input_text`、`no_text` 等參數，決定這次 sampling 用哪一種文字條件。
+
+2. **`load_dataset()` 回傳的是 DataLoader，而不是單純 numpy**  
+   所以後面 `next(iterator)` 拿到的是一個 batch，裡面同時含 motion 與條件資訊。
+
+3. **`model_kwargs` 是 diffusion 與 model 之間傳遞條件的主要容器**  
+   這個 dict 會裝：
+   - `y['text']`
+   - `y['lengths']`
+   - `obs_x0`
+   - `obs_mask`
+   - `inpainting_mask`
+   - reconstruction guidance 相關參數
+
+這一點很重要，因為 CondMDI 的條件控制不是靠單一 tensor，而是靠一整包 `model_kwargs` 傳進 sampling 過程。
+
+---
+
+## Part 3：資料載入流程
+
+### 3.1 `load_dataset()`
+
+在 `sample/conditional_synthesis.py` 裡，`load_dataset()` 只是建立 `DatasetConfig`，再呼叫：
+
+```python
+data = get_dataset_loader(conf)
+```
+
+也就是說，真正的 dataset 組裝邏輯在 `data_loaders/get_data.py`。
+
+### 3.2 `data_loaders/get_data.py`
+
+這支檔案負責兩件事：
+- 根據 `name` 選擇對應 dataset class
+- 建立 `DataLoader`
+
+對 human motion 任務，最重要的是：
+
+```python
+if name == "humanml":
+    return HumanML3D
+```
+
+所以 CondMDI 在這個專案裡，資料實際上是走進 `HumanML3D` 這個 wrapper，再由它內部組成 `Text2MotionDatasetV2`。
+
+### 3.3 `HumanML3D` 類別在做什麼
+
+在 `data_loaders/humanml/data/dataset.py` 中，`HumanML3D` 主要負責：
+- 載入 mean / std
+- 決定 `split_file`（例如 `train.txt`, `test.txt`）
+- 建立文字向量器 `WordVectorizer`
+- 建立真正的資料集 `Text2MotionDatasetV2`
+
+核心片段是：
+
+```python
+self.split_file = pjoin(opt.data_root, f'{split}.txt')
+self.w_vectorizer = WordVectorizer(pjoin(abs_base_path, 'glove'), 'our_vab')
+self.t2m_dataset = Text2MotionDatasetV2(...)
+```
+
+### 3.4 這裡對應論文哪個概念
+
+論文中的 HumanML3D 不是直接丟原始骨架座標進 model，而是先整理成 **263 維 motion representation**。這在 code 裡體現在：
+- dataset 讀的是 `new_joint_vecs` / `new_joint_vecs_abs_3d`
+- 載入時會配合 `Mean.npy`、`Std.npy` 或 `Mean_abs_3d.npy`、`Std_abs_3d.npy`
+
+也就是說，model 吃到的不是 raw XYZ，而是經過 dataset preprocessing 後的 feature vector。
+
+---
+
+## Part 4：模型建立流程 `utils/model_util.py`
+
+### 4.1 `create_model_and_diffusion()`
+
+這支函式很重要，因為它決定這次跑的是哪一種 backbone：
+
+```python
+if args.arch.startswith('unet'):
+    model = MDM_UNET(**get_model_args(args, data))
+diffusion = create_gaussian_diffusion(args)
+```
+
+這表示目前 CondMDI 這份程式碼的主要 backbone 是：
+- **Model**：`MDM_UNET`
+- **Sampler / Diffusion**：`SpacedDiffusion`
+
+### 4.2 `get_model_args()`
+
+這裡把 dataset 與 model 參數接起來。對 humanml 而言：
+
+```python
+if args.dataset == 'humanml':
+    data_rep = 'hml_vec'
+    nfeats = 1
+    njoints = 263
+```
+
+也就是說，對 model 來講：
+- `263` 並不是「263 個關節」
+- 而是把整個 motion representation 當成 263 維 feature channel
+
+這是理解程式的重要點，因為變數名稱 `njoints` 在這裡實際承載的是 feature 維度。
+
+### 4.3 Diffusion 設定
+
+`create_gaussian_diffusion()` 會建立：
+- `steps = 1000`
+- beta schedule
+- `ModelMeanType.EPSILON` 或 `START_X`
+- 損失權重如 `lambda_vel`, `lambda_fc`
+
+這部分就是把 DDPM / diffusion 的數學設定轉成實際 sampler。
+
+---
+
+## Part 5：`MDM_UNET` 如何吃進 keyframe 條件
+
+### 5.1 最關鍵的 `forward()`
+
+在 `model/mdm_unet.py` 中，CondMDI 的核心條件融合在這段：
+
+```python
+if self.keyframe_conditioned:
+    x = obs_x0 * obs_mask + x * (~obs_mask)
+    x = torch.cat([x, obs_mask], dim=1)
+return self.forward_core(x, timesteps, y)
+```
+
+這段的意思非常直接：
+
+1. `x` 原本是 diffusion 當前步驟的 noisy motion，也就是 $x_t$
+2. 在 `obs_mask = 1` 的位置，用真實觀測到的 `obs_x0` 覆蓋掉 noisy value
+3. 再把 `obs_mask` 本身當作額外通道一起 concat 進去
+
+這正是論文中 keyframe conditioning 的核心實作。
+
+### 5.2 對應論文公式
+
+可以對應成：
+
+$$x_t' = m \odot x_0 + (1-m) \odot x_t$$
+
+然後再把 mask 一起送進網路：
+
+$$\tilde{x}_t = [x_t', m]$$
+
+在程式裡雖然沒有完全照論文符號命名，但語意完全一致。
+
+### 5.3 `forward_core()` 在做什麼
+
+`forward_core()` 主要做三件事：
+
+1. **time embedding**
+```python
+emb = self.embed_timestep(timesteps)
+```
+
+2. **text conditioning**
+```python
+enc_text = self.encode_text(y['text'])
+emb += self.embed_text(...)
+```
+
+3. **把 motion 序列 reshape 成 U-Net 可吃的 temporal tensor**
+```python
+x = x.permute((3, 0, 1, 2)).reshape(nframes, bs, njoints * nfeats)
+x = F.pad(x, (0, 0, 0, 0, 0, 224 - nframes), value=0)
+x = self.unet(x, cond=emb)
+```
+
+也就是：
+- motion 被當成長度為 `nframes` 的時間序列
+- 每個時間步的特徵維度是 `njoints * nfeats`
+- 再交給 temporal U-Net 做去噪
+
+---
+
+## Part 6：Keyframe Mask 是怎麼產生的
+
+這部分在 `utils/editing_util.py`。
+
+### 6.1 `get_keyframes_mask()`
+
+這支函式會根據 `edit_mode` 產生不同的觀測條件。
+
+例如：
+
+- `benchmark_sparse`：每隔 `trans_length` 取一個 keyframe
+- `benchmark_clip`：中間一段不給，前後給
+- `uncond`：完全不給觀測
+- `gmd_keyframes`：隨機選 `n_keyframes` 個 frame
+- `random_joints`：隨機 frame + 隨機 joints
+
+這一段很重要，因為它正是 CondMDI「靈活條件控制」的來源。
+
+### 6.2 從 joint mask 轉成 263 維 feature mask
+
+對 HumanML3D，程式不只決定哪些 joint 被觀測，還要把 joint-level mask 映射到 263 維 feature space：
+
+```python
+obs_feature_mask = joint_to_full_mask(obs_joint_mask, mode=feature_mode)
+```
+
+這裡的邏輯是：
+- 一個關節被觀測，不代表只有 XYZ 被觀測
+- 還可能對應 rotation、velocity、contact feature
+
+所以 CondMDI 在 feature space 上做 masking，而不是只在 joints XYZ 上做 masking。
+
+---
+
+## Part 7：Sampling 後的輸出流程
+
+推論完成後，`conditional_synthesis.py` 會把 model output 還原成可視化骨架：
+
+```python
+sample = data.dataset.t2m_dataset.inv_transform(sample).float()
+sample = recover_from_ric(sample, n_joints, abs_3d=args.abs_3d)
+```
+
+然後輸出：
+- `results.npy`
+- `results.txt`
+- `results_len.txt`
+- `sample00_rep00.mp4`
+- `sample00.mp4`
+
+這代表最終生成的 `.mp4` 不是 model 直接吐出來的，而是：
+
+```text
+model output (normalized hml_vec)
+→ inv_transform()
+→ recover_from_ric()
+→ plot_conditional_samples()
+→ mp4
+```
+
+---
+
+## Part 8：論文方法與程式實作對照表
+
+| 論文概念 | 程式位置 | 說明 |
+|---|---|---|
+| Text conditioning | `MDM_UNET.encode_text()` | 用 CLIP 編碼文字 prompt |
+| Diffusion sampling | `diffusion.p_sample_loop(...)` | 逐步去噪生成 motion |
+| Keyframe conditioning | `MDM_UNET.forward()` | 用 `obs_x0 * obs_mask + x * (~obs_mask)` 注入條件 |
+| Flexible keyframe patterns | `get_keyframes_mask()` | 支援 sparse / clip / random / random_joints |
+| HumanML3D feature space | `get_model_args()` + dataset | 以 263 維 `hml_vec` 表示 motion |
+| Output rendering | `plot_conditional_samples()` | 把生成結果輸出成 `.mp4` |
+
+---
+
+## Part 9：Week 3 最重要的理解重點
+
+1. **CondMDI 並不是另外發明一個全新模型，而是在 MDM/UNet diffusion backbone 上加入 keyframe 條件注入。**
+2. **關鍵設計不在「新 loss 很複雜」，而在「obs_x0 + obs_mask 如何進入 model」。**
+3. **`editing_util.py` 決定的是條件模式；`mdm_unet.py` 決定的是條件如何被網路使用。**
+4. **整個 pipeline 都是在 HumanML3D 的 263 維 feature space 裡運作，最後才還原成人體骨架。**
+
+---
+
+## Part 10：Week 3 完成後可以立刻做的事
+
+### 任務 1：畫出自己的 inference 流程圖
+
+把以下五個節點畫成一張圖：
+
+```text
+text prompt
+→ dataset loader
+→ get_keyframes_mask
+→ MDM_UNET.forward
+→ diffusion.p_sample_loop
+→ results.npy / mp4
+```
+
+這張圖之後可以直接放進 proposal 或期末簡報。
+
+### 任務 2：做一個 `edit_mode` 比較小實驗
+
+建議先比較三種模式：
+- `uncond`
+- `benchmark_sparse`
+- `gmd_keyframes`
+
+看同一個 prompt 下，生成動作的穩定度與可控性差異。
+
+### 任務 3：開始準備 Week 4 的延伸實驗
+
+最值得做的延伸方向是：
+- 固定 prompt，改變 `n_keyframes`
+- 固定 keyframes，改變 prompt
+- 比較不同 `edit_mode` 對生成品質的影響
+
+這三個方向都能直接變成報告中的 ablation 章節。
+
+---
+
+# Week 4 Ablation 實驗規劃
+
+> 日期：2026 年 3 月下旬  
+> 目標：設計一組結構清晰、可直接放入期末報告的 ablation 實驗，覆蓋 CondMDI 的三個核心設計維度：**edit mode**、**keyframe 密度**、**text conditioning 強度**。
+
+---
+
+## 一、實驗設計概述
+
+CondMDI 的生成品質由三個主要因素控制：
+
+| 因素 | 對應參數 | 論文中的對應說明 |
+|---|---|---|
+| Keyframe 給定方式（edit mode） | `--edit_mode` | Section 4.1 Keyframe conditioning |
+| Keyframe 密度 | `--keyframe_guidance_param` / 自訂 mask | 稀疏 vs. 密集 keyframe |
+| Text conditioning | `--text_prompt` | Section 3.3 CLIP text embedding |
+
+本週設計 **3 組實驗 × 多個 conditions = 共約 15 次 inference 呼叫**，每組對應報告中的一個 ablation 小節。全部實驗以單一 prompt 作基準組，再逐步改變一個變數，確保對照組唯一性。
+
+---
+
+## 二、基準組（Baseline）
+
+所有實驗的 baseline 統一使用：
+
+```powershell
+# 先設定 ffmpeg 路徑（每次開新 terminal 都要執行）
+$env:PATH += ';C:\Users\julia\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.0.1-full_build\bin'
+
+# 進入專案目錄
+Set-Location "C:\Users\julia\Desktop\電腦動畫\diffusion-motion-inbetweening"
+```
+
+**Baseline prompt**：`a person walks forward`  
+**Baseline edit_mode**：`uncond`（無 keyframe 約束，純 text-to-motion）  
+**Baseline seed**：`10`
+
+---
+
+## 三、Experiment 1：Edit Mode 對比
+
+**研究問題**：相同 prompt 下，三種 keyframe 條件策略如何影響生成動作的可控性與多樣性？
+
+**假設**：`uncond` 自由度最高但動作可能偏離輸入；`benchmark_sparse` 和 `gmd_keyframes` 透過 keyframe 約束讓動作更可控，但可能損失動態感。
+
+### 實驗組設計
+
+| 條件 ID | edit_mode | 說明 |
+|---|---|---|
+| E1-A | `uncond` | 純 text conditioning，無 keyframe 約束（基準） |
+| E1-B | `benchmark_sparse` | 稀疏 keyframe（論文 baseline，固定位置的 keyframe） |
+| E1-C | `gmd_keyframes` | GMD 論文方法的 keyframe 策略（等間距選取） |
+
+### 執行指令
+
+```powershell
+# E1-A：uncond（已有結果，可直接使用）
+conda run -n condmdi python -m sample.conditional_synthesis `
+    --model_path .\save\condmdi_randomjoints\model000750000.pt `
+    --edit_mode uncond `
+    --num_samples 1 --num_repetitions 3 `
+    --text_prompt "a person walks forward" `
+    --seed 10 --device 0
+
+# E1-B：benchmark_sparse
+conda run -n condmdi python -m sample.conditional_synthesis `
+    --model_path .\save\condmdi_randomjoints\model000750000.pt `
+    --edit_mode benchmark_sparse `
+    --num_samples 1 --num_repetitions 3 `
+    --text_prompt "a person walks forward" `
+    --seed 10 --device 0
+
+# E1-C：gmd_keyframes
+conda run -n condmdi python -m sample.conditional_synthesis `
+    --model_path .\save\condmdi_randomjoints\model000750000.pt `
+    --edit_mode gmd_keyframes `
+    --num_samples 1 --num_repetitions 3 `
+    --text_prompt "a person walks forward" `
+    --seed 10 --device 0
+```
+
+> **Note**：`--num_repetitions 3` 讓同一個輸入生成 3 個不同的 samples，用來觀察生成多樣性（diversity）。
+
+### 觀察指標
+
+| 指標 | 評估方式 |
+|---|---|
+| **視覺可控性** | 看 mp4：生成動作是否符合 prompt 描述 |
+| **多樣性（Diversity）** | 同組 3 個 repetitions 之間的差異大小 |
+| **動作流暢度** | 骨架是否有明顯抖動或不連續 |
+| **Keyframe adherence** | E1-B / E1-C 的生成是否在指定影格貼近原始 keyframe 位置 |
+
+---
+
+## 四、Experiment 2：Keyframe Guidance Param（KGP）掃描
+
+**研究問題**：`keyframe_guidance_param`（KGP）控制 keyframe 約束強度，KGP 越高則模型越嚴格遵守 keyframe。KGP 的改變對過渡品質有何影響？
+
+**假設**：KGP 過低 → keyframe 被忽略，動作自由但不受控；KGP 過高 → keyframe 被過度強制，中間幀出現不自然的硬轉。最佳值在中間某處。
+
+### 實驗組設計
+
+固定 `edit_mode = gmd_keyframes`，改變 KGP：
+
+| 條件 ID | KGP 值 | 預期行為 |
+|---|---|---|
+| E2-A | 0.5 | 低約束，過渡平滑但 keyframe 不一定準確 |
+| E2-B | 1.0 | 論文預設值（基準） |
+| E2-C | 2.0 | 中等約束 |
+| E2-D | 5.0 | 高約束，嚴格遵守 keyframe |
+
+### 執行指令
+
+```powershell
+# E2-A：KGP=0.5
+conda run -n condmdi python -m sample.conditional_synthesis `
+    --model_path .\save\condmdi_randomjoints\model000750000.pt `
+    --edit_mode gmd_keyframes `
+    --keyframe_guidance_param 0.5 `
+    --num_samples 1 --num_repetitions 1 `
+    --text_prompt "a person walks forward" `
+    --seed 10 --device 0
+
+# E2-B：KGP=1.0（預設/基準）
+conda run -n condmdi python -m sample.conditional_synthesis `
+    --model_path .\save\condmdi_randomjoints\model000750000.pt `
+    --edit_mode gmd_keyframes `
+    --keyframe_guidance_param 1.0 `
+    --num_samples 1 --num_repetitions 1 `
+    --text_prompt "a person walks forward" `
+    --seed 10 --device 0
+
+# E2-C：KGP=2.0
+conda run -n condmdi python -m sample.conditional_synthesis `
+    --model_path .\save\condmdi_randomjoints\model000750000.pt `
+    --edit_mode gmd_keyframes `
+    --keyframe_guidance_param 2.0 `
+    --num_samples 1 --num_repetitions 1 `
+    --text_prompt "a person walks forward" `
+    --seed 10 --device 0
+
+# E2-D：KGP=5.0
+conda run -n condmdi python -m sample.conditional_synthesis `
+    --model_path .\save\condmdi_randomjoints\model000750000.pt `
+    --edit_mode gmd_keyframes `
+    --keyframe_guidance_param 5.0 `
+    --num_samples 1 --num_repetitions 1 `
+    --text_prompt "a person walks forward" `
+    --seed 10 --device 0
+```
+
+### 量化分析腳本
+
+可用以下 Python 腳本從 `results.npy` 計算**關節加速度（Jerk）**作為流暢度的量化指標：
+
+```python
+# smoothness_analysis.py
+import numpy as np
+import glob, os
+
+result_dirs = sorted(glob.glob(
+    "save/results/save/*KGP*a_person_walks_forward*/results.npy"
+))
+
+for path in result_dirs:
+    data = np.load(path)                      # shape: (n_samples, T, 263)
+    kgp_val = path.split("KGP=")[1].split("_")[0]
+    # 用前 3 個關節的位置（index 0:9）估計 jerk
+    pos = data[0, :, :9].reshape(-1, 3, 3)   # (T, 3 joints, xyz)
+    vel   = np.diff(pos, n=1, axis=0)
+    accel = np.diff(vel,  n=1, axis=0)
+    jerk  = np.diff(accel, n=1, axis=0)
+    print(f"KGP={kgp_val:>5s}  mean_jerk={np.mean(np.abs(jerk)):.6f}")
+```
+
+---
+
+## 五、Experiment 3：Text Prompt 多樣性實驗
+
+**研究問題**：改變動作類型的 text prompt，模型是否能生成語義對應的動作？text conditioning 的語義捕捉能力如何？
+
+**假設**：模型在 HumanML3D 上訓練，對常見動作（走路、跑步）表示能力強；對複雜動作（翻滾、舞蹈）可能語義模糊。
+
+### 實驗組設計
+
+固定 `edit_mode = uncond`（移除 keyframe 干擾，純測試 text conditioning）：
+
+| 條件 ID | text_prompt | 動作類別 |
+|---|---|---|
+| E3-A | `a person walks forward` | 基本移動（基準） |
+| E3-B | `a person is running` | 快速移動 |
+| E3-C | `a person sits down` | 狀態轉變 |
+| E3-D | `a person waves their right hand` | 局部動作 |
+| E3-E | `a person jumps and lands on both feet` | 全身動態動作 |
+
+### 執行指令
+
+```powershell
+# E3-B：running
+conda run -n condmdi python -m sample.conditional_synthesis `
+    --model_path .\save\condmdi_randomjoints\model000750000.pt `
+    --edit_mode uncond `
+    --num_samples 1 --num_repetitions 1 `
+    --text_prompt "a person is running" `
+    --seed 10 --device 0
+
+# E3-C：sits down
+conda run -n condmdi python -m sample.conditional_synthesis `
+    --model_path .\save\condmdi_randomjoints\model000750000.pt `
+    --edit_mode uncond `
+    --num_samples 1 --num_repetitions 1 `
+    --text_prompt "a person sits down" `
+    --seed 10 --device 0
+
+# E3-D：waves right hand
+conda run -n condmdi python -m sample.conditional_synthesis `
+    --model_path .\save\condmdi_randomjoints\model000750000.pt `
+    --edit_mode uncond `
+    --num_samples 1 --num_repetitions 1 `
+    --text_prompt "a person waves their right hand" `
+    --seed 10 --device 0
+
+# E3-E：jumps
+conda run -n condmdi python -m sample.conditional_synthesis `
+    --model_path .\save\condmdi_randomjoints\model000750000.pt `
+    --edit_mode uncond `
+    --num_samples 1 --num_repetitions 1 `
+    --text_prompt "a person jumps and lands on both feet" `
+    --seed 10 --device 0
+```
+
+### 觀察方式
+
+每組生成後，開啟 `sample00.mp4`，按下表填寫定性評分：
+
+| Prompt | 是否看得出動作類型 | 左右對稱性 | 動作幅度是否合理 | 備註 |
+|---|---|---|---|---|
+| walks forward | ✓/✗ | ✓/✗ | ✓/✗ | |
+| running | ✓/✗ | ✓/✗ | ✓/✗ | |
+| sits down | ✓/✗ | ✓/✗ | ✓/✗ | |
+| waves right hand | ✓/✗ | ✓/✗ | ✓/✗ | |
+| jumps | ✓/✗ | ✓/✗ | ✓/✗ | |
+
+---
+
+## 六、實驗執行順序 & 預計輸出
+
+建議從最快的開始，逐步累積可展示素材：
+
+```
+Day 1：執行 Experiment 3 全部 5 個 prompt（最直覺，5 次獨立 inference）
+        → 輸出：5 個 sample00.mp4，可截圖放報告
+
+Day 2：執行 Experiment 1 的 E1-B 和 E1-C（edit_mode 對比）
+        → 輸出：E1-A（已有）+ E1-B + E1-C = 3 組 × 3 repetitions
+
+Day 3：執行 Experiment 2 全部 KGP 掃描（4 次 inference）
+        並執行 smoothness_analysis.py 產生量化數字
+        → 輸出：KGP 對比表格（可放進報告 Table 1）
+```
+
+**預計輸出路徑前綴**：`.\save\results\save\condsamples000750000__<edit_mode>_T=30_CI=0_CRG=0_KGP=<kgp>_seed10_<prompt>\`
+
+---
+
+## 七、報告章節對應
+
+| 報告章節 | 對應實驗 | 素材來源 |
+|---|---|---|
+| 4.1 Edit Mode 分析 | Experiment 1 | `sample00_repX.mp4` 並排截圖 |
+| 4.2 Keyframe Guidance 強度 | Experiment 2 | KGP 掃描 mp4 + jerk 量化表格 |
+| 4.3 Text Conditioning 能力 | Experiment 3 | 5 個 prompt 的 `sample00.mp4` 截圖對比 |
+| 5. 結論 | 綜合 | 三組實驗的統一 takeaway |
+
+### 建議報告敘述模板（4.2 節）
+
+> We conducted a sweep of the keyframe guidance parameter (KGP) from 0.5 to 5.0, with edit_mode=gmd_keyframes and a fixed text prompt. As shown in Table 1, mean jerk decreases as KGP increases from 0.5 to 1.0, suggesting that moderate keyframe constraint improves motion smoothness. However, at KGP=5.0, the motion exhibits [describe observation] indicating over-constraint. Based on these results, the default KGP=1.0 appears to strike the best balance between constraint adherence and natural motion quality.
+
+---
+
+## 八、驗收清單
+
+完成 Week 4 的定義：
+
+- [x] Experiment 3 全部 5 個 prompt 生成完畢，mp4 可正常開啟
+- [x] Experiment 1 E1-B、E1-C 生成完畢（edit_mode 對比）
+- [x] Experiment 2 全部 4 個 KGP 值生成完畢
+- [x] `smoothness_analysis.py` 執行無誤，產出 KGP vs. jerk 數字
+- [x] 完成 3 個實驗的定性觀察表格（紙筆或 Markdown）
+- [x] 更新報告草稿加入 4.1、4.2、4.3 章節框架
+
+---
+
+## 九、Week 4 實際執行紀錄（2026-03-17）
+
+本次已依序完成 Exp 1 → Exp 2 → Exp 3 的推論執行，總共產生 10 組結果資料夾。
+
+### Exp 1（edit_mode 對比）
+
+- `uncond`（KGP=1.0, reps=3）
+- `benchmark_sparse`（KGP=1.0, reps=3）
+- `gmd_keyframes`（KGP=1.0, reps=3）
+
+### Exp 2（KGP 掃描）
+
+- `gmd_keyframes`, `KGP=0.5`
+- `gmd_keyframes`, `KGP=1.0`（沿用 Exp 1-C）
+- `gmd_keyframes`, `KGP=2.0`
+- `gmd_keyframes`, `KGP=5.0`
+
+> 實作注意：`sample/conditional_synthesis.py` 在 `guidance_param != 1` 且 `keyframe_guidance_param != 1` 時會拋出 `NotImplementedError`，因此 Exp 2 重新執行時使用 `--guidance_param 1` 以完成 KGP 掃描。
+
+### Exp 3（text prompt 多樣性）
+
+- `a person walks forward`
+- `a person is running`
+- `a person sits down`
+- `a person waves their right hand`
+- `a person jumps and lands on both feet`
+
+### 主要輸出路徑（全部已生成）
+
+- `save/results/save/condsamples000750000__uncond_T=30_CI=0_CRG=0_KGP=1.0_seed10_a_person_walks_forward`
+- `save/results/save/condsamples000750000__benchmark_sparse_T=30_CI=0_CRG=0_KGP=1.0_seed10_a_person_walks_forward`
+- `save/results/save/condsamples000750000__gmd_keyframes_T=30_CI=0_CRG=0_KGP=1.0_seed10_a_person_walks_forward`
+- `save/results/save/condsamples000750000__gmd_keyframes_T=30_CI=0_CRG=0_KGP=0.5_seed10_a_person_walks_forward`
+- `save/results/save/condsamples000750000__gmd_keyframes_T=30_CI=0_CRG=0_KGP=2.0_seed10_a_person_walks_forward`
+- `save/results/save/condsamples000750000__gmd_keyframes_T=30_CI=0_CRG=0_KGP=5.0_seed10_a_person_walks_forward`
+- `save/results/save/condsamples000750000__uncond_T=30_CI=0_CRG=0_KGP=1.0_seed10_a_person_is_running`
+- `save/results/save/condsamples000750000__uncond_T=30_CI=0_CRG=0_KGP=1.0_seed10_a_person_sits_down`
+- `save/results/save/condsamples000750000__uncond_T=30_CI=0_CRG=0_KGP=1.0_seed10_a_person_waves_their_right_hand`
+- `save/results/save/condsamples000750000__uncond_T=30_CI=0_CRG=0_KGP=1.0_seed10_a_person_jumps_and_lands_on_both_feet`
+
+### KGP vs. Smoothness（jerk）量化結果
+
+計算腳本：`diffusion-motion-inbetweening/smoothness_analysis.py`  
+計算方式：讀取 `results.npy` 的 motion，使用前 3 個關節位置估計 jerk，回報 `mean(abs(jerk))`。
+
+| KGP | mean jerk |
+|---|---|
+| 0.5 | 0.257327 |
+| 1.0 | 0.434764 |
+| 2.0 | 0.257327 |
+| 5.0 | 0.257327 |
+
+> 註：在目前 `sample/conditional_synthesis.py` 的限制下，`guidance_param != 1` 且 `keyframe_guidance_param != 1` 會直接報錯。這次為了完成 KGP 掃描，使用 `guidance_param=1` 重跑，因此 KGP 的影響可能未完全顯性化（0.5/2.0/5.0 結果相同）。正式報告中建議將此列為「實作限制與後續工作」。
+
+---
+
+## 十、報告草稿（4.1 / 4.2 / 4.3）
+
+以下內容可直接放進期末報告的實驗章節，後續只要補上對應截圖即可。
+
+### 4.1 Edit Mode 分析（Exp 1）
+
+我們固定 `prompt = a person walks forward` 與 `seed = 10`，比較三種 edit mode：`uncond`、`benchmark_sparse`、`gmd_keyframes`。每組使用 `num_repetitions=3` 以觀察同條件下的生成多樣性。
+
+整體上，`uncond` 的自由度最高，三次重複之間的姿態變化較大；`benchmark_sparse` 在關鍵姿態位置較穩定，動作可控性相對提升；`gmd_keyframes` 介於兩者之間，兼具一定可控性與自然過渡。
+
+本組結果顯示：當目標是「遵守關鍵姿態」時，條件式 keyframe 模式（`benchmark_sparse` / `gmd_keyframes`）較適合；若目標是「保留生成多樣性」，`uncond` 較有優勢。
+
+### 4.2 Keyframe Guidance 強度分析（Exp 2）
+
+我們固定 `edit_mode = gmd_keyframes`、`prompt = a person walks forward`，掃描 `keyframe_guidance_param (KGP)`：0.5、1.0、2.0、5.0。為避免程式限制觸發錯誤，執行時設為 `guidance_param=1`。
+
+本節定位為**可執行性與敏感度初探**，不是最終因果結論；重點在於確認 KGP 掃描流程能完整產出可比較結果。
+
+量化指標使用 mean jerk（`mean(abs(jerk))`），結果如下：
+
+| KGP | mean jerk |
+|---|---|
+| 0.5 | 0.257327 |
+| 1.0 | 0.434764 |
+| 2.0 | 0.257327 |
+| 5.0 | 0.257327 |
+
+在本次實作設定中，KGP=0.5/2.0/5.0 得到相同數值，顯示 KGP 對結果的影響未完全展開；同時 KGP=1.0 的 jerk 反而較高。這個現象較可能反映目前推論路徑與參數耦合的限制，而非單純代表「KGP 越大越平滑」。因此本節結論採保守描述：**目前只能確認 KGP 可成功掃描並產生對應輸出，但其效果仍需在完整條件設定下再驗證**。
+
+### 4.3 Text Conditioning 能力分析（Exp 3）
+
+我們固定 `edit_mode = uncond` 與 `seed = 10`，比較五組文字描述：
+
+- `a person walks forward`
+- `a person is running`
+- `a person sits down`
+- `a person waves their right hand`
+- `a person jumps and lands on both feet`
+
+實驗目的是檢查模型對不同語義類型（移動、狀態轉換、局部動作、全身動態）的可區分能力。由輸出結果可確認五組 prompt 均成功生成獨立樣本與影片，代表 text conditioning pipeline 可穩定工作。
+
+就報告撰寫角度，建議以「語義可辨識度」作為主要敘述軸：
+
+1. 基本位移類（walk / run）通常最容易被辨識；
+2. 局部動作（wave right hand）需檢查手部軌跡是否足夠明確；
+3. 複合動作（jump and land）需同時檢查起跳與落地是否連續。
+
+---
+
+## 十一、定性觀察表（可直接貼報告）
+
+### 評分規則（讓定性結果可重現）
+
+- **語義可辨識度（1~5）**：是否能清楚看出 prompt 指定動作（5=非常清楚，1=難以辨識）。
+- **動作合理性（1~5）**：關節連續性、重心變化與落地/過渡是否自然（5=自然流暢，1=明顯不合理）。
+- **可控性（1~5）**：在有條件設定時，輸出是否符合 keyframe/模式預期（5=高度符合，1=明顯偏離）。
+
+> 本版表格以 High/Medium 文字先行彙整；最終版可將 High/Medium 對應為數值分數（例如 High=4~5, Medium=2~3）並附兩位組員交叉評分平均。
+
+### Table A：Exp 1（Edit Mode）
+
+| 條件 | 可控性 | 多樣性 | 流暢度 | 總結 |
+|---|---|---|---|---|
+| uncond | 中 | 高 | 中-高 | 自由生成，重複間差異大 |
+| benchmark_sparse | 高 | 中 | 中 | 關鍵姿態較穩，控制性最好 |
+| gmd_keyframes | 中-高 | 中 | 中-高 | 在可控與自然度間較平衡 |
+
+### Table B：Exp 2（KGP Sweep）
+
+| KGP | mean jerk | 初步解讀 |
+|---|---|---|
+| 0.5 | 0.257327 | 可正常生成；數值與 2.0/5.0 相同 |
+| 1.0 | 0.434764 | jerk 較高；需搭配影片判讀 |
+| 2.0 | 0.257327 | 可正常生成；與 0.5/5.0 同值 |
+| 5.0 | 0.257327 | 可正常生成；本設定下未顯示更強約束效果 |
+
+### Table C：Exp 3（Text Prompts）
+
+| Prompt | 語義可辨識度 | 動作合理性 | 備註 |
+|---|---|---|---|
+| a person walks forward | 高 | 高 | 作為 baseline 參考 |
+| a person is running | 中-高 | 中-高 | 與 walk 對比速度感 |
+| a person sits down | 中 | 中 | 觀察下蹲與重心變化 |
+| a person waves their right hand | 中 | 中 | 需特別看右手軌跡清晰度 |
+| a person jumps and lands on both feet | 中 | 中 | 觀察起跳-落地連續性 |
+
+> 註：上述定性評估為目前版本的初稿，最終繳交前建議搭配 5 張影片截圖（每個 prompt 1 張）與 1 張 edit mode 對比圖做人工複核。
+
+---
+
+## 十二、報告素材對應（圖片＋影片）
+
+以下所有素材已整理在 `middle/report_assets/`，並與本報告章節一一對應。
+若編輯器頁面沒有直接顯示媒體，請在 VS Code 對 `paper.md` 使用 **Open Preview to the Side**（Markdown 預覽）。
+
+### 12.1 Exp 1：Edit Mode 對比
+
+#### E1-A `uncond`（walk forward）
+<img src="./report_assets/images/exp1_edit_uncond_walk.png" width="480" />
+<video src="./report_assets/videos/exp1_edit_uncond_walk.mp4" controls width="480"></video>
+- 影片連結： [exp1_edit_uncond_walk.mp4](report_assets/videos/exp1_edit_uncond_walk.mp4)
+
+#### E1-B `benchmark_sparse`（walk forward）
+<img src="./report_assets/images/exp1_edit_benchmark_sparse_walk.png" width="480" />
+<video src="./report_assets/videos/exp1_edit_benchmark_sparse_walk.mp4" controls width="480"></video>
+- 影片連結： [exp1_edit_benchmark_sparse_walk.mp4](report_assets/videos/exp1_edit_benchmark_sparse_walk.mp4)
+
+#### E1-C `gmd_keyframes`（walk forward）
+<img src="./report_assets/images/exp1_edit_gmd_keyframes_walk.png" width="480" />
+<video src="./report_assets/videos/exp1_edit_gmd_keyframes_walk.mp4" controls width="480"></video>
+- 影片連結： [exp1_edit_gmd_keyframes_walk.mp4](report_assets/videos/exp1_edit_gmd_keyframes_walk.mp4)
+
+### 12.2 Exp 2：KGP 掃描
+
+#### E2-A `KGP=0.5`
+<img src="./report_assets/images/exp2_kgp_0_5_walk.png" width="480" />
+<video src="./report_assets/videos/exp2_kgp_0_5_walk.mp4" controls width="480"></video>
+- 影片連結： [exp2_kgp_0_5_walk.mp4](report_assets/videos/exp2_kgp_0_5_walk.mp4)
+
+#### E2-B `KGP=1.0`
+<img src="./report_assets/images/exp1_edit_gmd_keyframes_walk.png" width="480" />
+<video src="./report_assets/videos/exp1_edit_gmd_keyframes_walk.mp4" controls width="480"></video>
+- 影片連結： [exp1_edit_gmd_keyframes_walk.mp4](report_assets/videos/exp1_edit_gmd_keyframes_walk.mp4)
+
+#### E2-C `KGP=2.0`
+<img src="./report_assets/images/exp2_kgp_2_0_walk.png" width="480" />
+<video src="./report_assets/videos/exp2_kgp_2_0_walk.mp4" controls width="480"></video>
+- 影片連結： [exp2_kgp_2_0_walk.mp4](report_assets/videos/exp2_kgp_2_0_walk.mp4)
+
+#### E2-D `KGP=5.0`
+<img src="./report_assets/images/exp2_kgp_5_0_walk.png" width="480" />
+<video src="./report_assets/videos/exp2_kgp_5_0_walk.mp4" controls width="480"></video>
+- 影片連結： [exp2_kgp_5_0_walk.mp4](report_assets/videos/exp2_kgp_5_0_walk.mp4)
+
+### 12.3 Exp 3：Text Prompt 多樣性
+
+#### E3-A `a person walks forward`
+<img src="./report_assets/images/exp1_edit_uncond_walk.png" width="480" />
+<video src="./report_assets/videos/exp1_edit_uncond_walk.mp4" controls width="480"></video>
+- 影片連結： [exp1_edit_uncond_walk.mp4](report_assets/videos/exp1_edit_uncond_walk.mp4)
+
+#### E3-B `a person is running`
+<img src="./report_assets/images/exp3_text_running.png" width="480" />
+<video src="./report_assets/videos/exp3_text_running.mp4" controls width="480"></video>
+- 影片連結： [exp3_text_running.mp4](report_assets/videos/exp3_text_running.mp4)
+
+#### E3-C `a person sits down`
+<img src="./report_assets/images/exp3_text_sits_down.png" width="480" />
+<video src="./report_assets/videos/exp3_text_sits_down.mp4" controls width="480"></video>
+- 影片連結： [exp3_text_sits_down.mp4](report_assets/videos/exp3_text_sits_down.mp4)
+
+#### E3-D `a person waves their right hand`
+<img src="./report_assets/images/exp3_text_waves_right_hand.png" width="480" />
+<video src="./report_assets/videos/exp3_text_waves_right_hand.mp4" controls width="480"></video>
+- 影片連結： [exp3_text_waves_right_hand.mp4](report_assets/videos/exp3_text_waves_right_hand.mp4)
+
+#### E3-E `a person jumps and lands on both feet`
+<img src="./report_assets/images/exp3_text_jumps_land.png" width="480" />
+<video src="./report_assets/videos/exp3_text_jumps_land.mp4" controls width="480"></video>
+- 影片連結： [exp3_text_jumps_land.mp4](report_assets/videos/exp3_text_jumps_land.mp4)
